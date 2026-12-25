@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AGHORA - Join Permanent Room</title>
+  <style>
+  .aghora-room {
+    background:#151525;
+    color:white;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    font-family:Arial;
+  }
+  .aghora-room input {
+    padding:14px;
+    width:85%;
+    border-radius:8px;
+    border:0;
+    margin:12px;
+  }
+  .aghora-room button {
+    padding:14px;
+    background:#00d6a0;
+    border:0;
+    border-radius:8px;
+    font-weight:bold;
+  }
+  </style>
+</head>
+<body>
+
+<div class="aghora-room">
+  <h2>🔒 AGHORA</h2>
+  <h3>Join Permanent Room</h3>
+
+  <input id="roomCode"
+    placeholder="Enter permanent room code">
+
+  <button onclick="connectRoom()">
+    CONNECT TO ROOM
+  </button>
+
+  <p id="status"></p>
+</div>
+
+<script>
+function connectRoom() {
+  const code = document
+    .getElementById("roomCode").value.trim();
+
+  if (code === "AGHORA2026") {
+    document.getElementById("status").innerText =
+      "Connecting... Join request needs admin approval.";
+  } else {
+    document.getElementById("status").innerText =
+      "Invalid room code!";
+  }
+}
+</script>
+
+</body>
+</html>
